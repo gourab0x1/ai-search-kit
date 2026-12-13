@@ -1,0 +1,20 @@
+{
+  "name": "ai-search-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript toolkit for AI search optimization: llms.txt, AI crawler rules, and JSON-LD builders.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "keywords": [
+    "llms-txt",
+    "ai-search",
+    "geo",
+    "json-ld",
+    "robots-txt",
+    "nextjs"
+  ],
+  "author": "Gourab Paul <gourabx01@gmail.com>",
+  "license": "MIT"
+}
