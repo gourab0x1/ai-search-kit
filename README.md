@@ -1,5 +1,7 @@
 # ai-search-kit
 
+[![CI](https://github.com/gourab0x1/ai-search-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gourab0x1/ai-search-kit/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript toolkit for AI search optimization (GEO / LLMO), extracted from production work at [Kynetiq Labs](https://www.kynetiqlabs.com).
 
 ## What it solves
